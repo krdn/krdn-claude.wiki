@@ -1,1 +1,53 @@
-Welcome to the krdn-claude wiki!
+# krdn-claude Wiki
+
+Claude Code 설정 및 커스터마이징 문서입니다.
+
+## 📚 목차
+
+### 시스템 아키텍처
+- [[트리-구조-에이전트-시스템]] - 프로젝트 오케스트레이션 시스템
+
+### 에이전트
+- [[Orchestrator-Agent]] - 프로젝트 오케스트레이터
+- [[Code-Reviewer-Agent]] - 코드 리뷰 에이전트
+
+### 스킬
+- [[Context-Manager-Skill]] - 세션 컨텍스트 관리
+- [[System-Check-Skill]] - 시스템 점검
+- [[Notify-Important-Skill]] - 알림 시스템
+- [[Port-Manager-Skill]] - 포트 관리
+
+### 구현 로드맵
+- [[Phase-1-기반-인프라]] ✅ 완료
+- [[Phase-2-도메인-에이전트]] 🔜 예정
+- [[Phase-3-CICD]] 🔜 예정
+- [[Phase-4-모니터링]] 🔜 예정
+- [[Phase-5-문서화]] 🔜 예정
+
+---
+
+## 🏗️ 현재 구성
+
+```
+~/.claude/
+├── agents/
+│   ├── orchestrator.md      # 프로젝트 오케스트레이터
+│   └── code-reviewer.md     # 코드 리뷰어
+├── skills/
+│   ├── context-manager/     # 컨텍스트 관리
+│   ├── system-check/        # 시스템 점검
+│   ├── notify-important/    # 알림
+│   ├── port-manager/        # 포트 관리
+│   ├── interview/           # 인터뷰
+│   └── prompt-assistant/    # 프롬프트 개선
+├── knowledge/
+│   ├── box/                 # 중앙 지식 저장소
+│   ├── contexts/            # 세션 컨텍스트
+│   └── handoffs/            # 인수인계 문서
+└── plugins/
+    └── (4개 플러그인 설치됨)
+```
+
+---
+
+**마지막 업데이트**: 2026-01-08
