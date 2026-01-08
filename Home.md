@@ -16,6 +16,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 
 ### 스킬
 - [[Context-Manager-Skill]] - 세션 컨텍스트 관리
+- [[Deploy-Manager-Skill]] - 배포 자동화
 - [[System-Check-Skill]] - 시스템 점검
 - [[Notify-Important-Skill]] - 알림 시스템
 - [[Port-Manager-Skill]] - 포트 관리
@@ -23,7 +24,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 ### 구현 로드맵
 - [[Phase-1-기반-인프라]] ✅ 완료
 - [[Phase-2-도메인-에이전트]] ✅ 완료
-- [[Phase-3-CICD]] 🔜 예정
+- [[Phase-3-CICD]] ✅ 완료
 - [[Phase-4-모니터링]] 🔜 예정
 - [[Phase-5-문서화]] 🔜 예정
 
@@ -45,6 +46,9 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 │   └── queue.json           # 작업 큐
 ├── skills/
 │   ├── context-manager/     # 컨텍스트 관리
+│   ├── deploy-manager/      # 배포 자동화
+│   │   ├── scripts/         # 배포/롤백 스크립트
+│   │   └── config/          # 환경별 설정
 │   ├── system-check/        # 시스템 점검
 │   ├── notify-important/    # 알림
 │   ├── port-manager/        # 포트 관리
