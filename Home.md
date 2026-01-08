@@ -12,6 +12,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 - [[AI-Manager-Agent]] - AI 도메인 관리자
 - [[N8N-Manager-Agent]] - N8N 도메인 관리자
 - [[Web-Manager-Agent]] - Web 도메인 관리자
+- [[Monitor-Agent]] - 시스템 모니터링 에이전트
 - [[Code-Reviewer-Agent]] - 코드 리뷰 에이전트
 
 ### 스킬
@@ -25,7 +26,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 - [[Phase-1-기반-인프라]] ✅ 완료
 - [[Phase-2-도메인-에이전트]] ✅ 완료
 - [[Phase-3-CICD]] ✅ 완료
-- [[Phase-4-모니터링]] 🔜 예정
+- [[Phase-4-모니터링]] ✅ 완료
 - [[Phase-5-문서화]] 🔜 예정
 
 ---
@@ -36,6 +37,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 ~/.claude/
 ├── agents/
 │   ├── orchestrator.md      # 프로젝트 오케스트레이터
+│   ├── monitor.md           # 시스템 모니터링
 │   ├── code-reviewer.md     # 코드 리뷰어
 │   └── domain/              # 도메인 에이전트
 │       ├── ai-manager.md    # AI 도메인
@@ -56,6 +58,9 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 │   └── prompt-assistant/    # 프롬프트 개선
 ├── knowledge/
 │   ├── box/                 # 중앙 지식 저장소
+│   │   ├── projects.json    # 프로젝트 맵
+│   │   ├── deployments.json # 배포 이력
+│   │   └── incidents.json   # 인시던트 로그
 │   ├── contexts/            # 세션 컨텍스트
 │   └── handoffs/            # 인수인계 문서
 └── plugins/
