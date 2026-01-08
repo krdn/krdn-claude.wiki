@@ -19,6 +19,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 - [[Context-Manager-Skill]] - 세션 컨텍스트 관리
 - [[Deploy-Manager-Skill]] - 배포 자동화
 - [[System-Check-Skill]] - 시스템 점검
+- [[Auto-Doc-Skill]] - 자동 문서화
 - [[Notify-Important-Skill]] - 알림 시스템
 - [[Port-Manager-Skill]] - 포트 관리
 
@@ -27,7 +28,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 - [[Phase-2-도메인-에이전트]] ✅ 완료
 - [[Phase-3-CICD]] ✅ 완료
 - [[Phase-4-모니터링]] ✅ 완료
-- [[Phase-5-문서화]] 🔜 예정
+- [[Phase-5-문서화]] ✅ 완료
 
 ---
 
@@ -52,6 +53,7 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 │   │   ├── scripts/         # 배포/롤백 스크립트
 │   │   └── config/          # 환경별 설정
 │   ├── system-check/        # 시스템 점검
+│   ├── auto-doc/            # 자동 문서화
 │   ├── notify-important/    # 알림
 │   ├── port-manager/        # 포트 관리
 │   ├── interview/           # 인터뷰
@@ -60,7 +62,10 @@ Claude Code 설정 및 커스터마이징 문서입니다.
 │   ├── box/                 # 중앙 지식 저장소
 │   │   ├── projects.json    # 프로젝트 맵
 │   │   ├── deployments.json # 배포 이력
-│   │   └── incidents.json   # 인시던트 로그
+│   │   ├── incidents.json   # 인시던트 로그
+│   │   ├── decisions.json   # ADR (의사결정 기록)
+│   │   ├── learnings.json   # 학습 내용
+│   │   └── shared/          # 공유 지식
 │   ├── contexts/            # 세션 컨텍스트
 │   └── handoffs/            # 인수인계 문서
 └── plugins/
